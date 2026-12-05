@@ -10,7 +10,7 @@
  "straps": [],
  "power": [],
  "sources": [
-  "Engineering/RTO-144/M463K/M463K.rto144.json",
+  "WBSps.ca/Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M463K-Submaster-Module/PINOUTS/M463K.rto144.json",
   "Modules/SUMMING/M463K/MANUALS/1974 - M463K - P038 - LB463-02-010 001.jpg",
   "Modules/SUMMING/M463K/MANUALS/1974 - M463K - P038 - LB463-02-010 003.jpg",
   "Modules/SUMMING/M463K/MANUALS/1974 - M463K - Submaster Module (2).pdf",
@@ -220,6 +220,6 @@
   }
  ],
  "built_from": {
-  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/IO/M463K.pins.json"
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M463K-Submaster-Module/PINOUTS/M463K.pins.json"
  }
 }
